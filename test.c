@@ -31,7 +31,7 @@ int main (){
     printf("Irish");
     // printf("Angela");
     printf("Kennevic");
-    // printf("Marvin");
+    printf("Marvin");
     // printf("Ryzza");
 
     // printf("NAME: Modify this with your name");
