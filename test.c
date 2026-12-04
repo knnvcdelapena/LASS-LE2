@@ -9,15 +9,14 @@ void addition (){
 
 void scalar (){
     printf("No lookie!");
+    printf("Hello world!");
 
 }
 
-
-/*
 void multiplication (){
+    printf("Matrix multiplication!!!!");
 
 }
-*/
 
 int main (){
 
