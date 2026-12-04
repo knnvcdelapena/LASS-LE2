@@ -6,12 +6,11 @@ void addition (){
 }
 */
 
-/*
+
 void scalar (){
+    printf("Hello world!");
 
 }
-*/
-
 
 void multiplication (){
     printf("Matrix multiplication!!!!");
