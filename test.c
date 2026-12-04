@@ -13,11 +13,11 @@ void scalar (){
 }
 
 
-/*
+
 void multiplication (){
+    printf("Matrix multiplication!!!!");
 
 }
-*/
 
 int main (){
 
