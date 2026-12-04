@@ -33,6 +33,8 @@ int main (){
     printf("Kennevic");
     printf("Marvin");
     // printf("Ryzza");
+    // printf("Marvin");
+    printf("Ryzza"); 
 
     // printf("NAME: Modify this with your name");
 
