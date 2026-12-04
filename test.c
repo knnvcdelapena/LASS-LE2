@@ -19,9 +19,9 @@ void multiplication (){
 */
 
 int main (){
+
+    printf("Hello world");
     
-
-
     // printf("Charles");
     // printf("Irish");
     // printf("Angela");
