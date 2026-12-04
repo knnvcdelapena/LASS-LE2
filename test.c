@@ -8,11 +8,9 @@ void addition (){
 
 
 void scalar (){
-    printf("Sclar team is here!");
+    printf("Hello world!");
 
 }
-
-
 
 void multiplication (){
     printf("Matrix multiplication!!!!");
