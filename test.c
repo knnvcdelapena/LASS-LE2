@@ -6,11 +6,12 @@ void addition (){
 }
 */
 
-/*
+
 void scalar (){
+    printf("Sclar team is here!");
 
 }
-*/
+
 
 
 void multiplication (){
