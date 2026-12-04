@@ -8,10 +8,11 @@ void addition (){
 
 
 void scalar (){
-    printf("No lookie!");
-    printf("Hello world!");
+    printf("Sclar team is here!");
 
 }
+
+
 
 void multiplication (){
     printf("Matrix multiplication!!!!");
@@ -31,7 +32,7 @@ int main (){
     // printf("Angela");
     printf("Kennevic");
     // printf("Marvin");
-    // printf("Ryzza");
+    printf("Ryzza"); 
 
     // printf("NAME: Modify this with your name");
 
