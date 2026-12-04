@@ -8,6 +8,7 @@ void addition (){
 
 
 void scalar (){
+    printf("No lookie!");
     printf("Hello world!");
 
 }
