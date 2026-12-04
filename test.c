@@ -22,7 +22,7 @@ int main (){
     
 
 
-    // printf("Charles");
+    printf("NAME: Charles Adrian Almocera");
     // printf("Irish");
     // printf("Angela");
     // printf("Kennevic");
