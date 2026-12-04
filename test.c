@@ -8,7 +8,7 @@ void addition (){
 
 
 void scalar (){
-    printf("Sclar team is here!");
+    printf("No lookie!");
 
 }
 
