@@ -1,10 +1,10 @@
 #include <stdio.h>
 
-/*
-void addition (){
 
+void addition (){
+    printf("kerwin noha here");
 }
-*/
+
 
 
 void scalar (){
@@ -25,7 +25,7 @@ int main (){
     // printf("Charles");
 
 
-    printf("NAME: Charles Adrian Almocera");
+    printf("Charles");
     printf("Irish");
     // printf("Angela");
     printf("Kennevic");
