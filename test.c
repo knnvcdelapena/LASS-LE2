@@ -1,5 +1,23 @@
 #include <stdio.h>
 
+/*
+void addition (){
+
+}
+*/
+
+/*
+void scalar (){
+
+}
+*/
+
+/*
+void multiplication (){
+
+}
+*/
+
 int main (){
     
 
