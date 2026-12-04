@@ -22,20 +22,12 @@ int main (){
 
     printf("Hello world");
     
-
-    // printf("Charles");
-
-
-    printf("NAME: Charles Adrian Almocera");
+    printf("Charles");
     printf("Irish");
     // printf("Angela");
     printf("Kennevic");
     printf("Marvin");
-    // printf("Ryzza");
-    // printf("Marvin");
     printf("Ryzza"); 
-
-    // printf("NAME: Modify this with your name");
 
     return 0;
 }
