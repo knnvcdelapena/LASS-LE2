@@ -6,7 +6,6 @@ void addition (){
 }
 */
 
-
 void scalar (){
     printf("Hello world!");
 
